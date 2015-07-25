@@ -1,5 +1,3 @@
-# Architecture Solution Suggestions
-
 ## Option 1 - HTTP-only
 
 * RESTfully-inspired, though no need to be pure REST.
