@@ -11,3 +11,7 @@ Welcome to the yummy-guacamole wiki!
 * [Aura](http://auraphp.com)
 * [Fuel](http://fuelphp.com)
 * [Silex](http://silex.sensiolabs.org)
+
+## Patterns
+
+[Specification Pattern](https://docs.google.com/presentation/d/1-t4dU9jumNdq2BSmK-sbbJBqeq9FPcD86t3KWPxGahM/edit#slide=id.p)
