@@ -1,5 +1,15 @@
 Welcome to the yummy-guacamole wiki!
 
+## Basic Domain Model
+
+* Users
+* Rooms
+* Messages
+
+## Optimiser
+
+**Turbo Shandy**
+
 ## Frameworks
 
 * [Symfony](https://symfony.com)
