@@ -21,6 +21,7 @@ Potentially limits any success beyond a pet-project this may have.
 The HTTP and WS gateways in the diagram are an example, we could only implement one of these, or more.
 * I imagine the gateway servers would have some logic in them themselves, filtering events from the domain model to make sure the relevant users received the message.
 * Domain model itself would be pure PHP. We wouldn’t need an MVC framework, just components, persistence libraries etc.
+* Communication between the model and gateways would be cross-process, possibly using something like [RabbitMQ](https://www.rabbitmq.com/tutorials/tutorial-one-php.html) or [ZeroMQ](http://zeromq.org/).
 
 ### Advantages 
 Solution allows for experimentation, new technologies.
