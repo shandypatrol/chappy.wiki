@@ -11,9 +11,11 @@ The domain model will track a user session (kind of; need a better name). This w
 * User B sends a message. This arrives at the gateway, which notifies the domain controller with a request containing the "new message" operation, user B's current session ID, the room it was sent in, and the chat message itself.
 * The domain controller dispatches this to the domain model, which in turn persists the message, and determines that it needs to raise events for the controller to consume. There will be three events
 
-1. User A's session ID, a "new message" header, and the message content.
-2. User B's session ID, a "new message" header, and the message content.
-3. User C's session ID, a "new message" header, and the message content.
+ Session ID | Header        | Other
+------------|---------------|----------------
+User A      | "new message" | message content
+User B      | "new message" | message content
+User C      | "new message" | message content
 
 * Note that an event containing User D's session ID is not triggered, as they are not in the room; this determination is the responsibility of the domain model.
 * The gateways receiving these three events can simple route the event to the appropriate clients based on the session ID in the message.
