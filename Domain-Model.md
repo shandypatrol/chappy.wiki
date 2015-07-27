@@ -1,6 +1,4 @@
-Welcome to the yummy-guacamole wiki!!
 
-## Basic Domain Model
 
 ### Users
 ### Rooms
