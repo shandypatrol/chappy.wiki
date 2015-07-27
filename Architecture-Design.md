@@ -22,6 +22,7 @@ The HTTP and WS gateways in the diagram are an example, we could only implement 
 * I imagine the gateway servers would have some logic in them themselves, filtering events from the domain model to make sure the relevant users received the message.
 * Domain model itself would be pure PHP. We wouldn’t need an MVC framework, just components, persistence libraries etc.
 * Communication between the model and gateways would be cross-process, possibly using something like [RabbitMQ](https://www.rabbitmq.com/tutorials/tutorial-one-php.html) or [ZeroMQ](http://zeromq.org/).
+* The domain model controller could be a daemon process written in whatever language (PHP: React, JS: NodeJS), which forks PHP scripts when it receives a request from a gateway. The PHP script will run the domain model and do the work, returning responses to the initiating controller daemon. The controller becomes a CGI-like process, playing a role similar to php-fpm in standard HTTP web-server/fpm stacks.
 
 ### Advantages 
 Solution allows for experimentation, new technologies.
