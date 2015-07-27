@@ -5,7 +5,7 @@
 ### Messages
 
 ### Sessions
-The domain model will track a user session (kind of; need a better name). This will be an abstract connection to the chat server, identified by a unique ID generated when a user authenticates with the session. The domain model will raise notification to attached gateways under the context of a session. This will be to encapsulate logic of which users should get updates to their chat in the domain model, rather than implemented in the gateways themselves. An simple example:
+The domain model will track a user session (kind of; need a better name). This will be an abstract connection to the chat server, identified by a unique ID generated when a user authenticates with the session. The domain model will raise notification to attached gateways under the context of a session. This will be to encapsulate logic of which users should get updates to their chat in the domain model, rather than implemented in the gateways themselves. A simple example:
 * User A, B and C are all connected and chatting in room X.
 * User D is connected, but not in room X.
 * User B sends a message. This arrives at the gateway, which notifies the domain controller with a request containing the "new message" operation, user B's current session ID, the room it was sent in, and the chat message itself.
