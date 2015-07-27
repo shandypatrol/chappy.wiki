@@ -15,5 +15,5 @@ The domain model will track a user session (kind of; need a better name). This w
 2. User B's session ID, a "new message" header, and the message content.
 3. User C's session ID, a "new message" header, and the message content.
 
-* Note that an event containing User D's session ID is not triggered, as they are not in the room.
+* Note that an event containing User D's session ID is not triggered, as they are not in the room; this determination is the responsibility of the domain model.
 * The gateways receiving these three events can simple route the event to the appropriate clients based on the session ID in the message.
