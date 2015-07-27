@@ -17,15 +17,3 @@ The domain model will track a user session (kind of; need a better name). This w
 
 * Note that an event containing User D's session ID is not triggered, as they are not in the room.
 * The gateways receiving these three events can simple route the event to the appropriate clients based on the session ID in the message.
-
-## Libraries
-
-* [Doctrine](http://www.doctrine-project.org/)
-
-## Patterns
-
-* [Specification Pattern](https://docs.google.com/presentation/d/1-t4dU9jumNdq2BSmK-sbbJBqeq9FPcD86t3KWPxGahM/edit#slide=id.p)
-
-## Tools
-
-* [Vagrant](https://www.vagrantup.com)
