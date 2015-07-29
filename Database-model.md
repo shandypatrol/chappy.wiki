@@ -1,6 +1,7 @@
 Database model
 
-(https://drive.google.com/file/d/0ByWtZ3xgMTZFWl9JN0dJUm50ZEk/view)
+![](https://drive.google.com/file/d/0ByWtZ3xgMTZFWl9JN0dJUm50ZEk/view)
+
 
 [Model](https://www.dropbox.com/s/1xjmpyn8ph7lvnb/db%20model.mwb?dl=0)
 
